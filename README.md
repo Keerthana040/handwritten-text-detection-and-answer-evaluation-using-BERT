@@ -49,8 +49,6 @@ BERT Semantic Comparison → Similarity Score → Final Marks
 | BERT Similarity Score (on test set) | 72% |
 | Evaluation Agreement with Human Scorer | 70% |
 
-*(Fill with your actual results from the project)*
-
 ## Setup & Run
 
 ```bash
