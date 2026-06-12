@@ -13,7 +13,7 @@ scripts using OCR and BERT-based semantic similarity scoring.
 
 Manual evaluation of handwritten answer scripts is time-consuming and 
 subjective. This project explores whether OCR + NLP can automate the 
-process — transcribing student handwriting and semantically comparing 
+process - transcribing student handwriting and semantically comparing 
 it to a model answer to generate an objective score.
 
 ## Pipeline
@@ -24,12 +24,12 @@ BERT Semantic Comparison → Similarity Score → Final Marks
 
 ## Key Components
 
-- **CV Preprocessing** — image binarization, noise reduction, line 
+- **CV Preprocessing** - image binarization, noise reduction, line 
   segmentation for cleaner OCR input
-- **OCR Engine** — text extraction from handwritten answer images
-- **BERT Semantic Scoring** — cosine similarity between student answer 
+- **OCR Engine** - text extraction from handwritten answer images
+- **BERT Semantic Scoring** - cosine similarity between student answer 
   and model answer embeddings to score beyond keyword matching
-- **Automated Marking** — final score derived from similarity score × allocated marks
+- **Automated Marking** - final score derived from similarity score × allocated marks
 
 ## Tech Stack
 
